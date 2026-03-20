@@ -112,14 +112,12 @@ Este projeto contribuiu para o desenvolvimento de habilidades como:
 
 ## 🔗 Acesse o Projeto
 
-👉 **Live Demo:** (adicione aqui o link do Vercel)  
-👉 **Código:** (link do repositório)
-
----
-
 ## 🖼️ Preview
 
-![Preview do projeto](/public/ProjectPreview.gif)
+![Preview](/public/ProjectPreview.gif)
+
+👉 [Ver projeto ao vivo](https://focus-flow-saa-s.vercel.app/)
+
 
 ---
 
