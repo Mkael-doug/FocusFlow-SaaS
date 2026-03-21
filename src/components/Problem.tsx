@@ -44,7 +44,7 @@ export default function Problem() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="bg-surface p-8 rounded-2xl border border-white/5"
+              className="bg-surface p-5 sm:p-8 rounded-2xl border border-white/5 break-words"
             >
               <div className="w-12 h-12 bg-red-500/10 text-red-400 rounded-xl flex items-center justify-center mb-6">
                 {problem.icon}

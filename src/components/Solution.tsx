@@ -44,7 +44,7 @@ export default function Solution() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="bg-gradient-to-b from-surface to-background p-8 rounded-2xl border border-white/5 relative overflow-hidden group"
+              className="bg-gradient-to-b from-surface to-background p-5 sm:p-8 rounded-2xl border border-white/5 relative overflow-hidden group break-words"
             >
               <div className="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-2xl group-hover:bg-primary/20 transition-colors" />
               <div className="w-12 h-12 bg-primary/20 text-primary rounded-xl flex items-center justify-center mb-6 relative z-10">

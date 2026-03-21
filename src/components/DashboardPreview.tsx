@@ -70,8 +70,8 @@ export default function DashboardPreview() {
                 </div>
 
                 {/* Fake Stats Cards */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-                  <div className="bg-surface p-6 rounded-2xl border border-white/5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-8">
+                  <div className="bg-surface p-5 sm:p-6 rounded-2xl border border-white/5 break-words">
                     <div className="flex items-center gap-3 mb-4">
                       <div className="w-10 h-10 bg-primary/20 text-primary rounded-xl flex items-center justify-center">
                         <Activity size={20} />
@@ -79,12 +79,12 @@ export default function DashboardPreview() {
                       <span className="font-medium text-muted">Horas de Foco</span>
                     </div>
                     <div className="text-3xl font-bold mb-1">24.5h</div>
-                    <div className="text-accent text-sm flex items-center gap-1">
+                    <div className="text-accent text-sm flex flex-wrap items-center gap-1">
                       <span>+12% vs semana passada</span>
                     </div>
                   </div>
                   
-                  <div className="bg-surface p-6 rounded-2xl border border-white/5">
+                  <div className="bg-surface p-5 sm:p-6 rounded-2xl border border-white/5 break-words">
                     <div className="flex items-center gap-3 mb-4">
                       <div className="w-10 h-10 bg-accent/20 text-accent rounded-xl flex items-center justify-center">
                         <CheckCircle2 size={20} />
@@ -92,12 +92,12 @@ export default function DashboardPreview() {
                       <span className="font-medium text-muted">Sessões Concluídas</span>
                     </div>
                     <div className="text-3xl font-bold mb-1">42</div>
-                    <div className="text-accent text-sm flex items-center gap-1">
+                    <div className="text-accent text-sm flex flex-wrap items-center gap-1">
                       <span>+5 vs semana passada</span>
                     </div>
                   </div>
 
-                  <div className="bg-surface p-6 rounded-2xl border border-white/5">
+                  <div className="bg-surface p-5 sm:p-6 rounded-2xl border border-white/5 break-words">
                     <div className="flex items-center gap-3 mb-4">
                       <div className="w-10 h-10 bg-orange-500/20 text-orange-500 rounded-xl flex items-center justify-center">
                         <Flame size={20} />
@@ -105,14 +105,14 @@ export default function DashboardPreview() {
                       <span className="font-medium text-muted">Ofensiva Atual</span>
                     </div>
                     <div className="text-3xl font-bold mb-1">12 dias</div>
-                    <div className="text-muted text-sm flex items-center gap-1">
+                    <div className="text-muted text-sm flex flex-wrap items-center gap-1">
                       <span>Seu recorde é 15 dias</span>
                     </div>
                   </div>
                 </div>
 
                 {/* Fake Chart Area */}
-                <div className="bg-surface rounded-2xl border border-white/5 p-6 h-64 flex items-end gap-2 md:gap-4 justify-between mt-8">
+                <div className="bg-surface rounded-2xl border border-white/5 p-4 sm:p-6 h-64 flex items-end gap-1 sm:gap-2 md:gap-4 justify-between mt-8 overflow-x-hidden">
                   {[40, 70, 45, 90, 65, 85, 50].map((height, i) => (
                     <div key={i} className="w-full h-full flex flex-col justify-end group cursor-pointer">
                       <motion.div 

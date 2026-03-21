@@ -50,7 +50,7 @@ export default function Features() {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-surface p-6 rounded-2xl border border-white/5"
+                  className="bg-surface p-5 sm:p-6 rounded-2xl border border-white/5 break-words"
                 >
                   <div className="w-10 h-10 bg-secondary/20 text-secondary rounded-lg flex items-center justify-center mb-4">
                     {feature.icon}
@@ -69,8 +69,8 @@ export default function Features() {
             className="relative"
           >
             <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-secondary/20 rounded-3xl blur-3xl" />
-            <div className="relative bg-surface border border-white/10 rounded-3xl p-8 shadow-2xl">
-              <div className="flex items-center justify-between mb-8">
+            <div className="relative bg-surface border border-white/10 rounded-3xl p-5 sm:p-8 shadow-2xl break-words">
+              <div className="flex flex-wrap items-center justify-between mb-8 gap-2">
                 <div>
                   <h4 className="font-bold text-lg">Sessão Atual</h4>
                   <p className="text-muted text-sm">Deep Work - Desenvolvimento</p>
@@ -91,9 +91,9 @@ export default function Features() {
                 </div>
               </div>
               
-              <div className="flex justify-center gap-4">
-                <button className="bg-surface-hover hover:bg-white/10 px-6 py-3 rounded-xl font-medium transition-colors">Pausar</button>
-                <button className="bg-primary hover:bg-primary-hover px-6 py-3 rounded-xl font-medium transition-colors">Concluir</button>
+              <div className="flex justify-center gap-2 sm:gap-4 mt-8">
+                <button className="bg-surface-hover hover:bg-white/10 px-4 sm:px-6 py-3 rounded-xl font-medium transition-colors w-full sm:w-auto">Pausar</button>
+                <button className="bg-primary hover:bg-primary-hover px-4 sm:px-6 py-3 rounded-xl font-medium transition-colors w-full sm:w-auto">Concluir</button>
               </div>
             </div>
           </motion.div>
